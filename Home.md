@@ -7,6 +7,7 @@
     - Team
     - Summary of the application
 2. [Technical Overview](https://github.com/emmateva18/AMASS/wiki/3.-Technical-Overview)
+	- General concept
 	- Functions overview
 	- Quality Assurance and Testing
 	- Blockschemes
