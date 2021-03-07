@@ -3,8 +3,9 @@
   * Team
   * Summary of the application
 * [Technical Overview](https://github.com/emmateva18/AMASS/wiki/2.-Technical-Overview)
-  * Functions overview
-  * Quality Assurance and Testing
-  * Blockschemes
+	- General concept
+	- Functions overview
+	- Quality Assurance and Testing
+	- Blockschemes
 * [Conclusion](https://github.com/emmateva18/AMASS/wiki/3.-Conclusion)
 * [Master test plan](https://github.com/emmateva18/AMASS/wiki/Master-test-plan)
