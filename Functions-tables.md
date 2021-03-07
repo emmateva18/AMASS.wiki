@@ -1,6 +1,6 @@
 ## Contents:
 1. [Logic.h](#logic)
-2. [Functions overview](#funoverview)
+2. [AdvancedFileOperations.h](#advancedFileOperations)
 3. [Quality Assurance and Testing](#qatesting)
 4. [Blockschemes](#blockschemes)
 ***
@@ -39,6 +39,8 @@ void updateTeamStatus | TEAM& team, STATUS newStatus | Updates teams' status | R
 void updateSchoolName | SCHOOL& school, string newName | Updates schools' name | Returns nothing
 void updateSchoolCity | SCHOOL& school, string newCity | Updates schools' city | Returns nothing
 void updateSchoolAdress | SCHOOL& school, string newAddress | Updates schools' address | Returns nothing
+
+<a name="advancedFileOperations"></a>
  ## 2. AdvancedFileOperations.h
 Name of function and its type | Arguments|Short description | Returned value
 ------------ | ------------- | ------------- | -------------
