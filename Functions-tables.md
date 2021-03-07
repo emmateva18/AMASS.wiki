@@ -5,7 +5,7 @@
 4. [Blockschemes](#blockschemes)
 ***
 <a name="logic"></a>
-
+## Logic.h
 Name of function and its type | Arguments|Short description | Returned value
 ------------ | ------------- | ------------- | -------------
 void init | vector<SCHOOL>& schools | Initializing data in the vector schools of type SCHOOL | Returns nothing
