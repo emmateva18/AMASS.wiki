@@ -39,3 +39,22 @@ void updateTeamStatus | TEAM& team, STATUS newStatus | Updates teams' status | R
 void updateSchoolName | SCHOOL& school, string newName | Updates schools' name | Returns nothing
 void updateSchoolCity | SCHOOL& school, string newCity | Updates schools' city | Returns nothing
 void updateSchoolAdress | SCHOOL& school, string newAddress | Updates schools' address | Returns nothing
+ ## 2. AdvancedFileOperations.h
+Name of function and its type | Arguments|Short description | Returned value
+------------ | ------------- | ------------- | -------------
+void readRecord | std::fstream& file, STUDENT& student | Reads record for student in the file | Returns nothing
+void readRecord | std::fstream& file, TEACHER& teacher | Reads record for teacher in the file | Returns nothing
+void readRecord | std::fstream& file, DATE& date | Reads record for date in the file | Returns nothing
+void readRecord | std::fstream& file, TEAM_MEMBER& member | Reads record for team member in the file | Returns nothing
+void readRecord | std::fstream& file, TEAM& member | Reads record for member in the file | Returns nothing
+void readRecord | std::fstream& file, SCHOOL& school | Reads record for school in the file | Returns nothing
+void readDataBase | std::vector<SCHOOL>& schools | Reads record of school from file | Returns nothing
+void saveDataBase | std::vector<SCHOOL>& schools | Saves record of school from file | Returns nothing
+void save | std::fstream& file, ROLE role | Saves records for role in file | Returns nothing
+void save | std::fstream& file, STUDENT student | Saves records for role in file | Returns nothing
+void save | std::fstream& file, TEACHER teacher | Saves records for teacher in file | Returns nothing
+void save | std::fstream& file, DATE date | Saves records for date in file | Returns nothing
+void save | std::fstream& file, TEAM_MEMBER member | Saves records for team member in file | Returns nothing
+void save | std::fstream& file, TEAM team | Saves records for team in file | Returns nothing
+void save | std::fstream& file, SCHOOL school | Saves records for school in file | Returns nothing
+
