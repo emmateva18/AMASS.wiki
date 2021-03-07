@@ -6,10 +6,10 @@
 1. [About](https://github.com/emmateva18/AMASS/wiki/1.-About)
     - Team
     - Summary of the application
-2. [Technical Overview](https://github.com/emmateva18/AMASS/wiki/3.-Technical-Overview)
+2. [Technical Overview](https://github.com/emmateva18/AMASS/wiki/2.-Technical-Overview)
 	- General concept
 	- Functions overview
 	- Quality Assurance and Testing
 	- Blockschemes
-3. [Conclusion](https://github.com/emmateva18/AMASS/wiki/4.-Conclusion)
+3. [Conclusion](https://github.com/emmateva18/AMASS/wiki/3.-Conclusion)
 4. [Master test plan](https://github.com/emmateva18/AMASS/wiki/Master-test-plan)
