@@ -1,7 +1,7 @@
 ## Contents:
 1. [Logic.h](#logic)
 2. [AdvancedFileOperations.h](#advancedFileOperations)
-3. [Quality Assurance and Testing](#qatesting)
+3. [BasicFileOperations.h](#BasicFileOperations)
 4. [Blockschemes](#blockschemes)
 ***
 <a name="logic"></a>
@@ -60,3 +60,20 @@ void save | std::fstream& file, TEAM_MEMBER member | Saves records for team memb
 void save | std::fstream& file, TEAM team | Saves records for team in file | Returns nothing
 void save | std::fstream& file, SCHOOL school | Saves records for school in file | Returns nothing
 
+<a name="BasicFileOperations"></a>
+## 3. BasicFileOperations.h
+
+Name of function and its type | Arguments|Short description | Returned value
+------------ | ------------- | ------------- | -------------
+void saveStr | std::fstream& file, std::string str | Saves variable of type string in file | Returns nothing
+void saveBool | std::fstream& file, bool a | Saves variable of type bool in file | Returns nothing
+void saveInt | std::fstream& file, int integer | Saves variable of type int in file | Returns nothing
+void saveShortInt | std::fstream& file, uint16_t num | Saves variable of type short int in file | Returns nothing
+void saveVec | std::fstream& file, std::vector<int> vec | Saves vector of type int in file | Returns nothing
+void saveVec | std::fstream& file, std::vector<std::string> vec | Saves vector of type string in file | Returns nothing
+void readStr | std::fstream& file, std::string& str | Read variable of type string from file | Returns nothing
+void readInt | std::fstream& file, int& num | Read variable of type int from file | Returns nothing
+void readShortInt | std::fstream& file, uint16_t& num | Read variable of type short int from file | Returns nothing
+void readBool | std::fstream& file, bool& a | Read variable of type bool from file | Returns nothing
+void readVec | std::fstream& file, std::vector<std::string>& vec | Read vector of type string from file | Returns nothing
+void readVec | std::fstream& file, std::vector<int>& vec | Read vector of type int from file | Returns nothing
