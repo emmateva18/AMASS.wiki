@@ -3,11 +3,8 @@
 2. [Definitions](#definitions)
 3. [Entry and exit criteria](#criteria)
 4. [Objectives and tasks](#objandtasks)
-5. [Scope](#scope)
-6. [Approach](#approach)
-7. [Testing process](#testingprocess)
-8. [Estimation](estimation)
-9. [Environment requirements](#envrequirements)
+5. [Approach](#approach)
+6. [Testing process](#testingprocess)
 ***
 <a name="introduction"></a>
 ## 1. Introduction
@@ -47,18 +44,14 @@ The main tasks that will be completed in accordance with the test objectives wil
   * Setting the appropriate testing levels and types\
   * Executing Unit tests
 
-<a name="scope"></a>
-## 5. Scope
 <a name="approach"></a>
-## 6. Approach
+## 5. Approach
 This section describes all of the major activities and techniques that are used to test.
   * Functional testing
   * Usability testing
-  * System level
-  * IAntegration level
+
 <a name="testingprocess"></a>
-## 7. Testing process
-<a name="estimation"></a>
-## 8. Estimation
-<a name="envrequirements"></a>
-## 9. Environment requirements
+## 6. Testing process
+#### Unit Testing- We used Visual Studio 2019 for the unit testing of our project. This allowed us to test our functions automatically. <br>
+  * Example of Unit testing: <br>
+![unitTesting](https://user-images.githubusercontent.com/58329141/110242319-32bf8e00-7f5e-11eb-811b-a69f5e3a4126.png)
