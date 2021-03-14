@@ -15,7 +15,7 @@ This document provides a plan to test a console-based application. The project i
 
 <a name="definitions"></a>
 ## 2. Definitions
-AMASS: Accumulated Management Area for Safe Storage
+### AMASS: Accumulated Management Area for Safe Storage
 
 <a name="criteria"></a>
 ## 3. Entry and exit criteria
@@ -55,3 +55,5 @@ This section describes all of the major activities and techniques that are used 
 #### Unit Testing- We used Visual Studio 2019 for the unit testing of our project. This allowed us to test our functions automatically. <br>
   * Example of Unit testing: <br>
 ![unitTesting](https://user-images.githubusercontent.com/58329141/110242319-32bf8e00-7f5e-11eb-811b-a69f5e3a4126.png)
+
+#### Manual testing
