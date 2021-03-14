@@ -57,3 +57,4 @@ This section describes all of the major activities and techniques that are used 
 ![unitTesting](https://user-images.githubusercontent.com/58329141/110242319-32bf8e00-7f5e-11eb-811b-a69f5e3a4126.png)
 
 #### Manual testing
+  * Here you can see our test suites: [Manual tests](https://codingburgas-my.sharepoint.com/:x:/g/personal/emmateva18_codingburgas_bg/EX0m1Ka9b9xLqE4xhD4aZCUBXDdlQumLKcP2LIt_CZW1aQ?e=46tdfQ)
