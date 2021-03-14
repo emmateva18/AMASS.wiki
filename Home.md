@@ -12,4 +12,4 @@
 	- Quality Assurance and Testing
 	- Blockschemes
 3. [Conclusion](https://github.com/emmateva18/AMASS/wiki/3.-Conclusion)
-4. [Master test plan](https://github.com/emmateva18/AMASS/wiki/Master-test-plan)
+4. [QA Documentation](https://github.com/emmateva18/AMASS/wiki/QA-Documentation)
