@@ -1,9 +1,18 @@
 ## Contents:
+### [Server:](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#server-1)
 1. [Logic.h](#logic)
 2. [AdvancedFileOperations.h](#advancedFileOperations)
-3. [BasicFileOperations.h](#BasicFileOperations)
-4. [Blockschemes](#blockschemes)
+3. [BasicFileOperations.h](#basicFileOperations)
+4. [ServerConnection.h](#serverConnection)
+### [Client:](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#client-1)
+1. [Presentation.h](#presentation)
+2. [ClientConnection.h](#clientConnection)
+3. [Menu.h](#menu)
+### [CommunicationLibrary:](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#communicationlibrary-1)
+1. [CommunicationLibrary.h](#comLibrary)
 ***
+<a name="server"></a>
+# Server:
 <a name="logic"></a>
 ## 1. Logic.h
 Name of function and its type | Arguments|Short description | Returned value
@@ -40,6 +49,8 @@ void updateSchoolName | SCHOOL& school, string newName | Updates schools' name |
 void updateSchoolCity | SCHOOL& school, string newCity | Updates schools' city | Returns nothing
 void updateSchoolAdress | SCHOOL& school, string newAddress | Updates schools' address | Returns nothing
 
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
+
 <a name="advancedFileOperations"></a>
  ## 2. AdvancedFileOperations.h
 Name of function and its type | Arguments|Short description | Returned value
@@ -60,7 +71,9 @@ void save | std::fstream& file, TEAM_MEMBER member | Saves records for team memb
 void save | std::fstream& file, TEAM team | Saves records for team in file | Returns nothing
 void save | std::fstream& file, SCHOOL school | Saves records for school in file | Returns nothing
 
-<a name="BasicFileOperations"></a>
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
+
+<a name="basicFileOperations"></a>
 ## 3. BasicFileOperations.h
 
 Name of function and its type | Arguments|Short description | Returned value
@@ -77,3 +90,133 @@ void readShortInt | std::fstream& file, uint16_t& num | Read variable of type sh
 void readBool | std::fstream& file, bool& a | Read variable of type bool from file | Returns nothing
 void readVec | std::fstream& file, std::vector<std::string>& vec | Read vector of type string from file | Returns nothing
 void readVec | std::fstream& file, std::vector<int>& vec | Read vector of type int from file | Returns nothing
+
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
+
+<a name="serverConnection"></a>
+## 4. ServerConnection.h
+Name of function and its type | Arguments|Short description | Returned value
+------------ | ------------- | ------------- | -------------
+string getCurrentHour | - | Returns the time that a function was called in string format | Returns the time that a function was called in string format
+string codeToString | SYSTEM_CODE code | Converts the system code to a string | Returns the system code as a string
+void logRecord | asio::ip::tcp::socket& socket, SYSTEM_CODE code | Documents the proccess in the "logs.txt" file | Returns nothing
+void processRequest | asio::ip::tcp::socket& socket, std::vector`<SCHOOL>`& schools | Processing the users' input | Returns nothing
+void startServer | std::vector`<SCHOOL>` schools | Starts the server | Returns nothing
+
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
+
+***
+<a name="client"></a>
+# Client:
+
+<a name="presentation"></a>
+## 1. Presentation.h
+
+Name of function and its type | Arguments|Short description | Returned value
+------------ | ------------- | ------------- | -------------
+string statusToString | STATUS status | Converts picked status to a string  | Returns the status as a string
+string nameToString | string fName, string mName, string surname | Converts name to a string | Returns the status as a string
+string vectorIntToString | vector<int> vec | Converts a vector of int to a string | Returns the  vector of int as a string
+vector<int> assignStudentInTeamMenu | SCHOOL& school | Assigns a student in team based on their ids | Returns the students' and teams' ids
+void listSchoolsDetails | vector<SCHOOL> schools | Displays all schools' id and name | Returns nothing
+void listSchoolDetails | SCHOOL school | Displays one schools' id and name | Returns nothing
+void clearInputStream | - | Checks if there is data in the stream and if there is- it removes it | Returns nothing
+STUDENT enterStudent | - | A function for entering the students' data: names, grade and email | Returns the students' data
+TEACHER enterTeacher | - | A function for entering the teachers' data: names, grade and email | Returns the teachers' data
+TEAM enterTeam | int maxPlayerPerTeam | A function for entering the teams' data: name and description | Returns the teams' data
+ROLE enterRole | - | A function for entering the roles' data: name  | Returns the roles' data
+bool isStringInputValid | string input | Checks if an element of the string is not a letter and if the string does not begin with space | Returns true if the string is valid and false if it is not
+void enterString | string& str, string text | A function for inputting a string that calls the "isStringInputValid" to check is the inputed string is valid or not | Returns nothing
+int tryReadInt | - | Checks if the entered data is from type int | If the entered data if of type int- it returns it, if it is not- it throws an exception
+void enterInt | int& variable, string text | A function for inputting a variable if type int that calls the "tryReadInt" to check is the inputed int is valid or not | Returns nothing
+void enterEmail | string& email, string text | A function for inputting an email that checks if it is valid or not | Returns nothing
+void enterGrade | string& grade, string text | A function for inputting the students' grade that checks if it is valid or not | Returns nothing
+void enterBool | bool& boolean, string text | A function for inputting a variable of type bool that checks if it is valid or not | Returns nothing
+void enterVectorOfIntegers | vector<int>& vec | A function for inputting a vector of type int | Returns nothing
+
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
+
+<a name="clientConnection"></a>
+## 2. ClientConnection.h
+
+Name of function and its type | Arguments|Short description | Returned value
+------------ | ------------- | ------------- | -------------
+void sendRequest | SYSTEM_CODE code, T data, int schoolId | Sends request to the server besed on the system code | Returns nothing
+void tableRequest | asio::ip::tcp::socket& socket, SYSTEM_CODE code, SCHOOL& school, int id | Requests all the information for a specific table | Returns nothing
+void readRequest | SYSTEM_CODE code, ROLE& role | Requests data for the role and reads it | Returns nothing
+void readRequest | SYSTEM_CODE code, STUDENT& student | Requests data for the student and reads it | Returns nothing
+void readRequest | SYSTEM_CODE code, TEACHER& teacher | Requests data for the teacher and reads it | Returns nothing
+void readRequest | SYSTEM_CODE code, DATE& date | Requests data for the date and reads it | Returns nothing
+void readRequest | SYSTEM_CODE code, TEAM_MEMBER& member | Requests data for the team members  and reads it | Returns nothing
+void readRequest | SYSTEM_CODE code, TEAM& team | Requests data for the team and reads it | Returns nothing
+void readRequest | SYSTEM_CODE code, SCHOOL& school, int id | Requests data for the school and reads it | Returns nothing
+void readRequest | SYSTEM_CODE code, std::vector<SCHOOL>& schools | Requests data for all schools and reads it | Returns nothing
+void exitProgram | - | Exits the program | Returns nothing
+void requestCrtSch | - | Sends request to the server to create a school | Returns nothing
+void requestReadDB | - | Sends request to the server to read the database | Returns nothing
+void getSchoolId | - | Sends request to the server to get the schools's id | Returns nothing
+int readSchoolId | - | Sends request to the server to read the schools's id | Returns string as int
+void requestCrtTeacher | - | Sends request to the server to create a techer | Returns nothing
+void requestCrtStudent | - | Sends request to the server to create a student | Returns nothing
+void requestCrtRole | - | Sends request to the server to create a role | Returns nothing
+void requestDeleteSchool | - | Sends request to the server to delete a school | Returns nothing
+void requestDeleteTeam | - | Sends request to the server to delete a team | Returns nothing
+void requestDeleteRole | - | Sends request to the server to delete a role | Returns nothing
+void requestDeleteStudent | - | Sends request to the server to delete a student | Returns nothing
+void requestDeleteTeacher | - | Sends request to the server to delete a teacher | Returns nothing
+void requestInputMaxNumOfMem | - | Sends request to the server to input the maximum number of members in a team | Returns nothing
+void requestUpdateSchoolName | - | Sends request to the server to update the schools's name | Returns nothing
+void requestUpdateSchoolAddress | - | Sends request to the server to update the schools's address | Returns nothing
+void requestUpdateSchoolCity | - | Sends request to the server to update the schools's city | Returns nothing
+void requestUpdateTeacherFirstName | - | Sends request to the server to update the teachers' first name | Returns nothing
+void requestUpdateTeacherMiddleName | - | Sends request to the server to update the teachers' middle name | Returns nothing
+void requestUpdateTeacherSurname | - | Sends request to the server to update the teachers' surname | Returns nothing
+void requestUpdateTeacherEmail | - | Sends request to the server to update the teachers' email | Returns nothing
+void requestUpdateTeacherTeams | - | Sends request to the server to update the teachers' teams | Returns nothing
+void requestUpdateTeamName | - | Sends request to the server to update teams' name | Returns nothing
+void requestUpdateTeamDescription | - | Sends request to the server to update teams' description | Returns nothing
+void requestUpdateTeamStatus | - | Sends request to the server to update teams' status | Returns nothing
+void requestUpateTeamMembers | - | Sends request to the server to update teams' members | Returns nothing
+void requestUpdateStudentEmail | - | Sends request to the server to update students' email | Returns nothing
+void requestUpdateStudentFirstName | - | Sends request to the server to update students' first name | Returns nothing
+void requestUpdateStudentMiddleName | - | Sends request to the server to update students' middle name | Returns nothing
+void requestUpdateStudentSurname | - | Sends request to the server to update students' surname | Returns nothing
+void requestUpdateStudentClass | - | Sends request to the server to update students' grade | Returns nothing
+void requestUpdateStudentIsInTeam | - | Sends request to the server to update if student is in team | Returns nothing
+
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
+
+<a name="menu"></a>
+## 3. Menu.h
+
+Name of function and its type | Arguments|Short description | Returned value
+------------ | ------------- | ------------- | -------------
+void resetPositions | vector `<MENU>` & menus | Resets the positions in the menu | Returns nothing
+bool validate | int selection, MENU menu | Checks if the user input is correct | Returns true id it is, false- if it is not
+void getUserInput | vector `<MENU>` menus | Function for navigating through thr menu items | Returns nothing
+vector `<MENU>` initMenus | - | Function for initializing the menus | Returns the menus
+
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
+
+***
+<a name="comLibrary"></a>
+# CommunicationLibrary:
+<a name="comLibrary"></a>
+## 1. CommunicationLibrary.h
+
+Name of function and its type | Arguments|Short description | Returned value
+------------ | ------------- | ------------- | -------------
+void writeShortInt | asio::ip::tcp::socket& socket, uint16_t num | Sends a variable of type short int to the server | Returns nothing
+void writeStr | asio::ip::tcp::socket& socket, string str | Sends a variable of type string to the server | Returns nothing
+void writeInt | asio::ip::tcp::socket& socket, int integer | Sends a variable of type int to the server | Returns nothing
+void writeBool | asio::ip::tcp::socket& socket, bool a | Sends a variable of type bool to the server | Returns nothing
+void writeVec | asio::ip::tcp::socket& socket, vector`<int>` vec | Sends a vector of type int to the server | Returns nothing
+void writeVec | asio::ip::tcp::socket& socket, vector`<string>` vec | Sends a vector of type string to the server | Returns nothing
+void readStr | asio::ip::tcp::socket& socket, string& str | Reads a variable of type string from the server | Returns nothing
+void readInt | asio::ip::tcp::socket& socket, int& num | Reads a variable of type int from the server | Returns nothing
+void readShortInt | asio::ip::tcp::socket& socket, uint16_t& num | Reads a variable of type short int from the server | Returns nothing
+void readBool | asio::ip::tcp::socket& socket, bool& a | Reads a variable of type bool from the server | Returns nothing
+void readVec | asio::ip::tcp::socket& socket, vector`<string>`& vec | Reads a vector of type string from the server | Returns nothing
+void readVec | asio::ip::tcp::socket& socket, vector`<int>`& vec | Reads a vector of type int from the server | Returns nothing
+
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
