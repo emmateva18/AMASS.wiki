@@ -5,6 +5,7 @@
 4. [Objectives and tasks](#objandtasks)
 5. [Approach](#approach)
 6. [Testing process](#testingprocess)
+7. [Estimation](#estimation)
 ***
 <a name="introduction"></a>
 ## 1. Introduction
@@ -58,3 +59,14 @@ This section describes all of the major activities and techniques that are used 
 
 #### Manual testing
   * Here you can see our test suites: [Manual tests](https://codingburgas-my.sharepoint.com/:x:/g/personal/emmateva18_codingburgas_bg/EX0m1Ka9b9xLqE4xhD4aZCUBXDdlQumLKcP2LIt_CZW1aQ?e=46tdfQ)
+
+<a name="estimation"></a>
+## 7. Estimation
+Task|Type|Complexity|Order|Days
+------------ | ------------- | ------------- | ------------- | -------------
+Test plan | Independent| 3| 1| 1
+Test Report | Independent| 4| During the whole process| -
+Bug Report | Independent| 4| During the whole process| -
+Manual Testing | Dependent| 4| During the whole process| -
+Unit Testing | Dependent| 3| During the whole process| -
+#### Total count of days: 6
