@@ -1,5 +1,5 @@
 ![109979898-11656480-7d08-11eb-9196-20023e8e9f8a-removebg-preview](https://user-images.githubusercontent.com/58329141/110172859-70a99e80-7e06-11eb-9e1c-d48942635f95.png)
-## Accumulated Management Area for Safe Storage
+## <i> Accumulated Management Area for Safe Storage </i>
 ***
 
 ### Table of contents:
