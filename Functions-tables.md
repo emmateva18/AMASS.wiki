@@ -1,14 +1,14 @@
 ## Contents:
-### [Server:](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#server-1)
+### [Server:](https://github.com/emmateva18/AMASS/wiki/Functions-tables/#server-1)
 1. [Logic.h](#logic)
 2. [AdvancedFileOperations.h](#advancedFileOperations)
 3. [BasicFileOperations.h](#basicFileOperations)
 4. [ServerConnection.h](#serverConnection)
-### [Client:](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#client-1)
+### [Client:](https://github.com/emmateva18/AMASS/wiki/Functions-tables/#client-1)
 1. [Presentation.h](#presentation)
 2. [ClientConnection.h](#clientConnection)
 3. [Menu.h](#menu)
-### [CommunicationLibrary:](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#communicationlibrary-1)
+### [CommunicationLibrary:](https://github.com/emmateva18/AMASS/wiki/Functions-tables/#communicationlibrary-1)
 1. [CommunicationLibrary.h](#comLibrary)
 ***
 <a name="server"></a>
@@ -49,7 +49,7 @@ void updateSchoolName | SCHOOL& school, string newName | Updates schools' name |
 void updateSchoolCity | SCHOOL& school, string newCity | Updates schools' city | Returns nothing
 void updateSchoolAdress | SCHOOL& school, string newAddress | Updates schools' address | Returns nothing
 
-#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/#contents)
 
 <a name="advancedFileOperations"></a>
  ## 2. AdvancedFileOperations.h
@@ -71,7 +71,7 @@ void save | std::fstream& file, TEAM_MEMBER member | Saves records for team memb
 void save | std::fstream& file, TEAM team | Saves records for team in file | Returns nothing
 void save | std::fstream& file, SCHOOL school | Saves records for school in file | Returns nothing
 
-#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/#contents)
 
 <a name="basicFileOperations"></a>
 ## 3. BasicFileOperations.h
@@ -91,7 +91,7 @@ void readBool | std::fstream& file, bool& a | Read variable of type bool from fi
 void readVec | std::fstream& file, std::vector<std::string>& vec | Read vector of type string from file | Returns nothing
 void readVec | std::fstream& file, std::vector<int>& vec | Read vector of type int from file | Returns nothing
 
-#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/#contents)
 
 <a name="serverConnection"></a>
 ## 4. ServerConnection.h
@@ -103,7 +103,7 @@ void logRecord | asio::ip::tcp::socket& socket, SYSTEM_CODE code | Documents the
 void processRequest | asio::ip::tcp::socket& socket, std::vector`<SCHOOL>`& schools | Processing the users' input | Returns nothing
 void startServer | std::vector`<SCHOOL>` schools | Starts the server | Returns nothing
 
-#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/#contents)
 
 ***
 <a name="client"></a>
@@ -134,7 +134,7 @@ void enterGrade | string& grade, string text | A function for inputting the stud
 void enterBool | bool& boolean, string text | A function for inputting a variable of type bool that checks if it is valid or not | Returns nothing
 void enterVectorOfIntegers | vector<int>& vec | A function for inputting a vector of type int | Returns nothing
 
-#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/#contents)
 
 <a name="clientConnection"></a>
 ## 2. ClientConnection.h
@@ -184,7 +184,7 @@ void requestUpdateStudentSurname | - | Sends request to the server to update stu
 void requestUpdateStudentClass | - | Sends request to the server to update students' grade | Returns nothing
 void requestUpdateStudentIsInTeam | - | Sends request to the server to update if student is in team | Returns nothing
 
-#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/#contents)
 
 <a name="menu"></a>
 ## 3. Menu.h
@@ -196,7 +196,7 @@ bool validate | int selection, MENU menu | Checks if the user input is correct |
 void getUserInput | vector `<MENU>` menus | Function for navigating through thr menu items | Returns nothing
 vector `<MENU>` initMenus | - | Function for initializing the menus | Returns the menus
 
-#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/#contents)
 
 ***
 <a name="comLibrary"></a>
@@ -219,4 +219,4 @@ void readBool | asio::ip::tcp::socket& socket, bool& a | Reads a variable of typ
 void readVec | asio::ip::tcp::socket& socket, vector`<string>`& vec | Reads a vector of type string from the server | Returns nothing
 void readVec | asio::ip::tcp::socket& socket, vector`<int>`& vec | Reads a vector of type int from the server | Returns nothing
 
-#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/_edit#contents)
+#### [Back to the top](https://github.com/emmateva18/AMASS/wiki/Functions-tables/#contents)
