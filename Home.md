@@ -13,3 +13,4 @@
 	- Blockschemes
 3. [Conclusion](https://github.com/emmateva18/AMASS/wiki/3.-Conclusion)
 4. [QA Documentation](https://github.com/emmateva18/AMASS/wiki/QA-Documentation)
+5. [How to download?](https://github.com/emmateva18/AMASS/wiki/How-to-download%3F)
