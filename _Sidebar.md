@@ -3,9 +3,8 @@
   * Team
   * Summary of the application
 * [Technical Overview](https://github.com/emmateva18/AMASS/wiki/2.-Technical-Overview)
-  * General concept
   * Functions overview
-  * Quality Assurance and Testing
+  * Used Technologies
   * Blockschemes
 * [Conclusion](https://github.com/emmateva18/AMASS/wiki/3.-Conclusion)
 * [QA Documentation](https://github.com/emmateva18/AMASS/wiki/QA-Documentation)
